@@ -38,8 +38,11 @@ i also like reading. trending pages, readmes, other peoples test suites. half of
 - [codepacct/codepact-action#75](https://github.com/codepacct/codepact-action/pull/75): `max-annotations` input
 - [kufeng76/compound-ops#21](https://github.com/kufeng76/compound-ops/pull/21): the `--help` smoke test now reads the command list from the parser
 - [krikz/rob_box_project#5606](https://github.com/krikz/rob_box_project/issues/5606): issue with 94 verified-fixable broken doc links
+- [dineshbolla9/automated-data-quality-platform#16](https://github.com/dineshbolla9/automated-data-quality-platform/pull/16): `iban` column format with the mod-97 check
+- [mylonasc/vllm-voxstack-conversational#51](https://github.com/mylonasc/vllm-voxstack-conversational/pull/51): nine dead links in the engine table
 - [allbelab/prwatch](https://github.com/allbelab/prwatch): status of all my prs and issues on one screen
 - [allbelab/mdlinkcheck](https://github.com/allbelab/mdlinkcheck): finds broken relative links and heading anchors in markdown
+- [allbelab/issuehunt](https://github.com/allbelab/issuehunt): finds issues nobody is on and drops repos whose rules a bot cant follow
 - [allbelab/field-notes](https://github.com/allbelab/field-notes): what actually cost time while sending small prs to other peoples repos
 
 ## good to know
