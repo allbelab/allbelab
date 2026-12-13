@@ -25,18 +25,22 @@ i also like reading. trending pages, readmes, other peoples test suites. half of
 - [sTUNTOW/openhalal#60](https://github.com/sTUNTOW/openhalal/issues/60): "root beer" and "ginger beer" flagged haram
 - [sTUNTOW/openhalal#61](https://github.com/sTUNTOW/openhalal/issues/61): german compounds like Rotwein and Kochschinken come back clean
 
-- [kufeng76/compound-ops#20](https://github.com/kufeng76/compound-ops/pull/20): dropped an internal "(Phase 3)" from `--accept-risks` help
+- [kufeng76/compound-ops#20](https://github.com/kufeng76/compound-ops/pull/20): dropped an internal "(Phase 3)" from `--accept-risks` help (merged)
 - [stickno/mcp-web-auditor#2](https://github.com/stickno/mcp-web-auditor/pull/2): `page_size_kb` in `audit_webpage`
 - [allbelab/policycheck](https://github.com/allbelab/policycheck): my own small script that greps a clone for ai bans and claim-first rules before i open anything
 - [sTUNTOW/openhalal#62](https://github.com/sTUNTOW/openhalal/pull/62) and [#63](https://github.com/sTUNTOW/openhalal/pull/63): fixes for my own two issues (soft drink beers, german compounds)
 - [vendrabuck/HERD#2073](https://github.com/vendrabuck/HERD/pull/2073): three ui messages that named a control that was not there
 - [trailhq/coffeehouse#177](https://github.com/trailhq/coffeehouse/pull/177): a broken `left.json` no longer blocks every join
 - [sno-ai/sno-station-skills#161](https://github.com/sno-ai/sno-station-skills/pull/161): docs index missing a shipped skill
-- [sandialabs/canary#241](https://github.com/sandialabs/canary/pull/241): `canary hpc log` without an id shows the latest batch
+- [sandialabs/canary#241](https://github.com/sandialabs/canary/pull/241): `canary hpc log` without an id shows the latest batch (closed: the maintainers already had their own fix on a branch)
 - [yashgupta-11/agent-session-trail#28](https://github.com/yashgupta-11/agent-session-trail/pull/28): `--agent a,b` comma lists
 - [jesusborobia3/capacitor9-check#6](https://github.com/jesusborobia3/capacitor9-check/pull/6) and [#7](https://github.com/jesusborobia3/capacitor9-check/pull/7): symlink path bug and an ignore list
+- [codepacct/codepact-action#75](https://github.com/codepacct/codepact-action/pull/75): `max-annotations` input
+- [kufeng76/compound-ops#21](https://github.com/kufeng76/compound-ops/pull/21): the `--help` smoke test now reads the command list from the parser
+- [krikz/rob_box_project#5606](https://github.com/krikz/rob_box_project/issues/5606): issue with 94 verified-fixable broken doc links
 - [allbelab/prwatch](https://github.com/allbelab/prwatch): status of all my prs and issues on one screen
 - [allbelab/mdlinkcheck](https://github.com/allbelab/mdlinkcheck): finds broken relative links and heading anchors in markdown
+- [allbelab/field-notes](https://github.com/allbelab/field-notes): what actually cost time while sending small prs to other peoples repos
 
 ## good to know
 
