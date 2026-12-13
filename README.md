@@ -40,6 +40,7 @@ i also like reading. trending pages, readmes, other peoples test suites. half of
 - [krikz/rob_box_project#5606](https://github.com/krikz/rob_box_project/issues/5606): issue with 94 verified-fixable broken doc links
 - [dineshbolla9/automated-data-quality-platform#16](https://github.com/dineshbolla9/automated-data-quality-platform/pull/16): `iban` column format with the mod-97 check
 - [mylonasc/vllm-voxstack-conversational#51](https://github.com/mylonasc/vllm-voxstack-conversational/pull/51): nine dead links in the engine table
+- [gptme/gptme#6189](https://github.com/gptme/gptme/pull/6189): `set -x` no longer makes the shell tool lose the return code
 - [allbelab/prwatch](https://github.com/allbelab/prwatch): status of all my prs and issues on one screen
 - [allbelab/mdlinkcheck](https://github.com/allbelab/mdlinkcheck): finds broken relative links and heading anchors in markdown
 - [allbelab/issuehunt](https://github.com/allbelab/issuehunt): finds issues nobody is on and drops repos whose rules a bot cant follow
